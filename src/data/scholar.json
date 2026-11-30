@@ -4,10 +4,10 @@
     "2023": 17,
     "2024": 35,
     "2025": 82,
-    "2026": 184
+    "2026": 185
   },
-  "citations_total": 328,
-  "fetched_at": "2026-11-23",
+  "citations_total": 329,
+  "fetched_at": "2026-11-30",
   "h_index": 10,
   "i10_index": 10,
   "publications": [
@@ -37,7 +37,7 @@
     },
     {
       "id": "U4DVTL0AAAAJ:Se3iqnhoufwC",
-      "num_citations": 20,
+      "num_citations": 21,
       "title": "Resetting dyson brownian motion",
       "year": 2025
     },
