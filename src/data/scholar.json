@@ -4,16 +4,16 @@
     "2023": 17,
     "2024": 35,
     "2025": 82,
-    "2026": 185
+    "2026": 187
   },
-  "citations_total": 329,
-  "fetched_at": "2026-11-30",
+  "citations_total": 331,
+  "fetched_at": "2026-12-07",
   "h_index": 10,
   "i10_index": 10,
   "publications": [
     {
       "id": "U4DVTL0AAAAJ:0EnyYjriUFMC",
-      "num_citations": 22,
+      "num_citations": 23,
       "title": "Dynamically emergent correlations in Brownian particles subject to simultaneous non-Poissonian resetting protocols",
       "year": 2026
     },
@@ -48,6 +48,12 @@
       "year": 2024
     },
     {
+      "id": "U4DVTL0AAAAJ:ULOm3_A8WrAC",
+      "num_citations": 0,
+      "title": "Capture of a diffusing lamb by three diffusing lions: hidden symmetry and an exact solution",
+      "year": 2026
+    },
+    {
       "id": "U4DVTL0AAAAJ:UebtZRa9Y70C",
       "num_citations": 21,
       "title": "Experimental evidence for strong emergent correlations between particles in a switching trap",
@@ -55,7 +61,7 @@
     },
     {
       "id": "U4DVTL0AAAAJ:W7OEmFMy1HYC",
-      "num_citations": 19,
+      "num_citations": 20,
       "title": "Resetting by rescaling: Exact results for a diffusing particle in one dimension",
       "year": 2024
     },
