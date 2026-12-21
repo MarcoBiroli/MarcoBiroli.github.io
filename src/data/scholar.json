@@ -4,10 +4,10 @@
     "2023": 17,
     "2024": 35,
     "2025": 82,
-    "2026": 187
+    "2026": 189
   },
-  "citations_total": 331,
-  "fetched_at": "2026-12-14",
+  "citations_total": 333,
+  "fetched_at": "2026-12-21",
   "h_index": 10,
   "i10_index": 10,
   "publications": [
@@ -31,13 +31,13 @@
     },
     {
       "id": "U4DVTL0AAAAJ:MXK_kJrjxJIC",
-      "num_citations": 15,
+      "num_citations": 16,
       "title": "First-passage resetting gas",
       "year": 2026
     },
     {
       "id": "U4DVTL0AAAAJ:Se3iqnhoufwC",
-      "num_citations": 21,
+      "num_citations": 22,
       "title": "Resetting dyson brownian motion",
       "year": 2025
     },
