@@ -4,10 +4,10 @@
     "2023": 17,
     "2024": 35,
     "2025": 82,
-    "2026": 189
+    "2026": 195
   },
-  "citations_total": 333,
-  "fetched_at": "2026-12-21",
+  "citations_total": 339,
+  "fetched_at": "2026-12-28",
   "h_index": 10,
   "i10_index": 10,
   "publications": [
@@ -37,13 +37,13 @@
     },
     {
       "id": "U4DVTL0AAAAJ:Se3iqnhoufwC",
-      "num_citations": 22,
+      "num_citations": 23,
       "title": "Resetting dyson brownian motion",
       "year": 2025
     },
     {
       "id": "U4DVTL0AAAAJ:Tyk-4Ss8FVUC",
-      "num_citations": 41,
+      "num_citations": 42,
       "title": "Dynamically emergent correlations between particles in a switching harmonic trap",
       "year": 2024
     },
@@ -61,13 +61,13 @@
     },
     {
       "id": "U4DVTL0AAAAJ:W7OEmFMy1HYC",
-      "num_citations": 20,
+      "num_citations": 22,
       "title": "Resetting by rescaling: Exact results for a diffusing particle in one dimension",
       "year": 2024
     },
     {
       "id": "U4DVTL0AAAAJ:Y0pCki6q_DkC",
-      "num_citations": 33,
+      "num_citations": 34,
       "title": "Exact extreme, order, and sum statistics in a class of strongly correlated systems",
       "year": 2024
     },
@@ -97,7 +97,7 @@
     },
     {
       "id": "U4DVTL0AAAAJ:qjMakFHDy7sC",
-      "num_citations": 81,
+      "num_citations": 82,
       "title": "Extreme statistics and spacing distribution in a Brownian gas correlated by resetting",
       "year": 2023
     },
